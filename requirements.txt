@@ -1,0 +1,7 @@
+pytest
+selenium
+requests
+PyYAML
+pytest-html
+webdriver-manager
+allure-pytest
